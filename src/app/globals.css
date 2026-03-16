@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-saffron-50: #fff8f1;
+  --color-saffron-100: #ffecd9;
+  --color-saffron-200: #ffd3b0;
+  --color-saffron-300: #ffb480;
+  --color-saffron-400: #ff8b46;
+  --color-saffron-500: #ff6610;
+  --color-saffron-600: #eb5004;
+  --color-saffron-700: #c23b05;
+  --color-saffron-800: #9a2f0c;
+  --color-saffron-900: #7c280e;
+  --color-saffron-950: #431105;
 
-@theme inline {
+  --color-gold-50: #fffaec;
+  --color-gold-100: #fff4d3;
+  --color-gold-200: #ffe5a6;
+  --color-gold-300: #ffd16d;
+  --color-gold-400: #ffb52c;
+  --color-gold-500: #ff9800;
+  --color-gold-600: #e57700;
+  --color-gold-700: #bf5600;
+  --color-gold-800: #994200;
+  --color-gold-900: #7d3704;
+  --color-gold-950: #481a00;
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
 }
 
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
+    --background: #050505;
+    --foreground: #ffffff;
+    --primary: var(--color-saffron-500);
+    --primary-foreground: #ffffff;
+    --secondary: var(--color-gold-500);
+    --secondary-foreground: #ffffff;
+    --muted: #1f1f1f;
+    --muted-foreground: #e0e0e0;
+    --accent: var(--color-saffron-900);
+    --accent-foreground: #ffffff;
+    --border: #333333;
+    --input: #333333;
+    --ring: var(--color-saffron-500);
+  }
+
+  .dark {
     --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: var(--color-saffron-50);
+    --primary: var(--color-saffron-500);
+    --primary-foreground: #ffffff;
+    --secondary: var(--color-gold-500);
+    --secondary-foreground: #ffffff;
+    --muted: var(--color-saffron-950);
+    --muted-foreground: var(--color-saffron-200);
+    --accent: var(--color-saffron-900);
+    --accent-foreground: var(--color-saffron-100);
+    --border: var(--color-saffron-950);
+    --input: var(--color-saffron-950);
+    --ring: var(--color-saffron-500);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
 }

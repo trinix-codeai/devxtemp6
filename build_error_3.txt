@@ -1,0 +1,23 @@
+
+> temp6@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 5.2s
+  Running TypeScript ...
+Failed to compile.
+
+./src/app/search/page.tsx:51:59
+Type error: Type '{ className: string; title: string; }' is not assignable to type 'IntrinsicAttributes & Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>'.
+  Property 'title' does not exist on type 'IntrinsicAttributes & Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>'.
+
+  49 |     const renderAmenityIcon = (amenity: string) => {
+  50 |         switch (amenity) {
+> 51 |             case 'wifi': return <Wifi className="w-4 h-4" title="WiFi" />;
+     |                                                           ^
+  52 |             case 'charging_point': return <BatteryCharging className="w-4 h-4" title="Charging Point" />;
+  53 |             case 'water_bottle': return <Droplets className="w-4 h-4" title="Water Bottle" />;
+  54 |             case 'cctv': case 'tracking': return <Shield className="w-4 h-4" title="Tracking/CCTV" />;
+Next.js build worker exited with code: 1 and signal: null
